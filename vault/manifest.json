@@ -1,0 +1,17 @@
+{
+  "version": "2.0.0",
+  "buildId": "7392d71486",
+  "buildTime": "2026-12-31 11:31",
+  "hint": "星盘已落锁 · 请输入 4 位星钥口令",
+  "requiresStarKey": true,
+  "kdf": {
+    "algo": "PBKDF2-SHA256",
+    "iterations": 200000,
+    "salt": "HGD8kQRGlQZi45nThib1pg=="
+  },
+  "wrappedKey": {
+    "iv": "GFpkkgSknUWT8ASl",
+    "data": "LOEt6xeKpO+Cz/nLp6vGIR5QkJ7qD0GZy3sufmK8qUazICYeVx3B+eHzxW5u5dcU"
+  },
+  "coreFile": "vault/core.enc"
+}
