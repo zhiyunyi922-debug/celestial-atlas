@@ -1,7 +1,7 @@
 {
   "version": "2.0.0",
-  "buildId": "72b9637cd4",
-  "buildTime": "2026-12-31 14:13",
+  "buildId": "46c850fc70",
+  "buildTime": "2027-01-01 01:35",
   "hint": "星盘已落锁 · 请输入 4 位星钥口令",
   "requiresStarKey": true,
   "kdf": {
