@@ -1,4 +1,4 @@
-const CACHE_NAME = 'celestial-atlas-46c850fc70';
+const CACHE_NAME = 'celestial-atlas-3821fbd34d';
 const PRECACHE = [
   './',
   './index.html',
